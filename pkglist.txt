@@ -22,8 +22,8 @@ bitwarden 2026.3.1-2.1
 bluedevil 1:6.8.2-1.1
 bluez-utils 5.88-1.1
 brave-bin 1:1.99.57-1
-breeze-gtk 6.8.2-1
-btop 1.4.7-1.1
+breeze-gtk 6.8.3-1
+btop 1.4.8-1.1
 cachyos-kernel-manager 1.19.0-1
 cachyos-keyring 20240331-1
 cachyos-mirrorlist 27-1
@@ -127,7 +127,7 @@ mediainfo-gui 26.10-1.1
 mesa-utils 9.0.0-7.1
 meson 1.12.1-2
 mkinitcpio-firmware 1.6.0-1
-mpv 1:0.41.0-7.1
+mpv 1:0.42.0-2
 mtr 0.96-1.1
 nano 9.3-1.1
 ncdu 2.9.2-1.1
