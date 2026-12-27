@@ -2,7 +2,7 @@ adobe-source-han-sans-otc-fonts 2.005-2
 adobe-source-han-serif-otc-fonts 2.003-2
 age 1.4.0-1.1
 alsa-utils 1.2.16-1.1
-amd-ucode 1:20261124-1
+amd-ucode 1:20261224-2
 amdsmi 10.2-1.1
 ansible 15.1.0-1
 ansible-lint 26.11.1-1
@@ -107,11 +107,11 @@ libreoffice-fresh 26.8.3-3.1
 libva-utils 2.24.0-1.1
 libva-vdpau-driver 0.7.4-7
 libvdpau-va-gl 0.4.2-5.1
-linux-cachyos 7.4.0-3
-linux-cachyos-headers 7.4.0-3
+linux-cachyos 7.4.0-6
+linux-cachyos-headers 7.4.0-6
 linux-cachyos-lts 6.18.68-1
 linux-cachyos-lts-headers 6.18.68-1
-linux-firmware 1:20261124-1
+linux-firmware 1:20261224-2
 lmstudio-bin 0.4.32-3
 lovr-playspace-bin 0.2.1-2
 lshw B.02.20-3.1
@@ -177,7 +177,7 @@ podman 6.2.1-1.1
 power-profiles-daemon 0.30-4
 powerdevil 6.8.4-1.1
 procs 0.14.12-1.1
-proton-ge-custom-bin 1:GE_Proton11_19-1
+proton-ge-custom-bin 1:GE_Proton11_20-1
 protontricks 1.15.2-1
 protonup-qt 2.16.0-1
 pwgen 2.08-4.1
