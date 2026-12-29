@@ -2,7 +2,7 @@ adobe-source-han-sans-otc-fonts 2.005-2
 adobe-source-han-serif-otc-fonts 2.003-2
 age 1.4.0-1.1
 alsa-utils 1.2.16-1.1
-amd-ucode 1:20261224-2
+amd-ucode 1:20261224-3
 amdsmi 10.2-1.1
 ansible 15.1.0-1
 ansible-lint 26.11.1-1
@@ -31,9 +31,9 @@ cachyos-mirrorlist 27-1
 cachyos-v3-mirrorlist 27-1
 cachyos-v4-mirrorlist 27-1
 calf 0.90.9-2.1
-chatterino2-bin 2.5.6-3
+chatterino2-bin 2.5.6-4
 cilium-cli 0.20.3-1.1
-claude-code 2.1.358-1
+claude-code 2.1.358-2
 copyq 17.0.0-3.1
 direnv 2.38.2-1.1
 docker-compose 5.8.1-1.1
@@ -111,7 +111,7 @@ linux-cachyos 7.4.0-6
 linux-cachyos-headers 7.4.0-6
 linux-cachyos-lts 6.18.68-1
 linux-cachyos-lts-headers 6.18.68-1
-linux-firmware 1:20261224-2
+linux-firmware 1:20261224-3
 lmstudio-bin 0.4.32-3
 lovr-playspace-bin 0.2.1-2
 lshw B.02.20-3.1
@@ -203,7 +203,7 @@ sqlitebrowser 3.13.1-3.1
 sshfs 3.7.7-1.1
 steam 1.0.0.87-3
 stow 2.4.1-1
-streamlink 8.6.3-1
+streamlink 8.7.0-1
 streamlink-twitch-gui-bin 2.5.3-1
 sudo 1.9.17.p2-7.1
 systemdgenie 0.99.0-8.1
